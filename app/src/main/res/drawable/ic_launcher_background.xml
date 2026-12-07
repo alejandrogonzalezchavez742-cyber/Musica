@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Fondo naranja en degradado: contrasta con el disco oscuro y su centro azul -->
-<shape xmlns:android="http://schemas.android.com/apk/res/android">
-    <gradient
-        android:angle="270"
-        android:endColor="#FFFF8A3D"
-        android:startColor="#FFFFD3A8" />
-</shape>
