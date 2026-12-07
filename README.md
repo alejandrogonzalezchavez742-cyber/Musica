@@ -18,8 +18,8 @@
 ---
 
 <p align="center">
-  <a href="https://github.com/alejandrogonzalezchavez742-cyber/M-sica/releases/latest">
-    <img src="https://img.shields.io/github/v/release/alejandrogonzalezchavez742-cyber/M-sica?label=Descargar%20APK&logo=android&color=FF8A3D" alt="Descargar APK" />
+  <a href="https://github.com/alejandrogonzalezchavez742-cyber/Musica/releases/latest">
+    <img src="https://img.shields.io/github/v/release/alejandrogonzalezchavez742-cyber/Musica?label=Descargar%20APK&logo=android&color=FF8A3D" alt="Descargar APK" />
   </a>
 </p>
 
@@ -66,13 +66,13 @@
 
 ## Cómo instalarla
 
-**Opción rápida:** descarga el APK desde [Releases](https://github.com/alejandrogonzalezchavez742-cyber/M-sica/releases/latest) e instálalo en tu celular.
+**Opción rápida:** descarga el APK desde [Releases](https://github.com/alejandrogonzalezchavez742-cyber/Musica/releases/latest) e instálalo en tu celular.
 
 **Desde el código:**
 
 1. Clona el repositorio:
    ```bash
-   git clone https://github.com/alejandrogonzalezchavez742-cyber/M-sica.git
+   git clone https://github.com/alejandrogonzalezchavez742-cyber/Musica.git
    ```
 2. Ábrelo con **Android Studio** y espera a que termine el *Gradle Sync*.
 3. Conecta tu celular con la **depuración USB** activada (o usa un emulador) y pulsa ▶ **Run**.
