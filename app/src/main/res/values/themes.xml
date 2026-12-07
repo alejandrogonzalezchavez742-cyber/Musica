@@ -1,0 +1,25 @@
+<resources>
+    <style name="Theme.Musica" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/accent_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">#FFFFDCC7</item>
+        <item name="colorOnPrimaryContainer">#FF3A1500</item>
+        <item name="colorSecondary">@color/accent2</item>
+        <item name="android:colorBackground">#FFFAFAFA</item>
+        <item name="colorSurface">#FFFAFAFA</item>
+        <item name="colorSurfaceContainerLow">#FFF1F1F1</item>
+        <item name="colorSurfaceContainerHigh">#FFEDEDED</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+
+    <!-- Pantalla de reproducción: siempre oscura -->
+    <style name="Theme.Musica.Player" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/accent</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <item name="colorSecondary">@color/accent2</item>
+        <item name="android:windowBackground">@color/player_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>

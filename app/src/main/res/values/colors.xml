@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Naranja y magenta, como el aro del botón de play -->
+    <color name="accent">#FFFF8A3D</color>
+    <color name="accent2">#FFC2389E</color>
+    <color name="accent_dark">#FFD9601F</color>
+    <color name="heart">#FFE53962</color>
+    <color name="player_bg">#FF121212</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
